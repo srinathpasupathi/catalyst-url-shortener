@@ -1,4 +1,4 @@
-# URL shortener
+# URL shortener on Catalyst by Zoho
 
 A URL shortener on [Catalyst by Zoho](https://catalyst.zoho.com/) with custom aliases, expiry dates, click counts and a small dashboard.
 
@@ -186,6 +186,15 @@ An unknown alias gives 404. A link that's off, expired or deleted gives 410. A l
 - **Run live, but without a sign-in:** creating, listing, changing and deleting links. A temporary test function called the same code with a made-up owner ID.
 - **Tested locally only:** the API with a signed-in user, one user trying to reach another user's links over HTTP, and the dashboard after sign-in. 36 automated tests run the function and the real `@zcatalyst` packages on Node 24 against the stand-in in `dev/`.
 - **Not tested:** the hosted sign-in page, the browser token across the two domains, a mapped domain, Security Rules, and the Production environment. Check the sign-in first when you deploy.
+
+## Related examples
+
+- [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys): add API keys and rate limits to an API
+- [catalyst-feature-flags](https://github.com/srinathpasupathi/catalyst-feature-flags): switch features on for some users without a deployment
+- [catalyst-audit-log](https://github.com/srinathpasupathi/catalyst-audit-log): record who did what, and notice later changes
+- [catalyst-calendar-feed](https://github.com/srinathpasupathi/catalyst-calendar-feed): publish events that people subscribe to in their calendar
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
 
 ## License
 
