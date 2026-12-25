@@ -19,7 +19,7 @@ Set up this URL shortener in my own Catalyst project. Read README.md and AGENTS.
    functions/go/catalyst-config.json.
 9. Show me what will be deployed and ask before you deploy. Then run `catalyst deploy --only functions:go`.
 10. Copy web/.env.example to web/.env.production and put the function URL in it.
-    Ask again, then run `catalyst deploy --only slate:links-web`.
+    Ask again, then run `catalyst deploy slate links-web`.
 11. Tell me how to add the Slate domain under Authorized Domains with CORS on.
 12. Test it with me: make a link, open it in a private window, check that the count goes up, switch it off,
     and check that it stops. I'll do the sign-in.
