@@ -1,0 +1,12 @@
+{
+  "Links": {
+    "link_alias": { "type": "Var Char", "mandatory": true, "unique": true },
+    "target_url": { "type": "Text", "mandatory": true },
+    "owner_id": { "type": "Var Char", "mandatory": true },
+    "link_status": { "type": "Var Char", "mandatory": true },
+    "expires_ms": { "type": "BigInt", "mandatory": true },
+    "click_count": { "type": "BigInt", "mandatory": true },
+    "create_token": { "type": "Var Char", "mandatory": true },
+    "created_ms": { "type": "BigInt", "mandatory": true }
+  }
+}
