@@ -41,6 +41,10 @@ URL shortener on Catalyst by Zoho. One Advanced I/O function in `functions/go`, 
 - `LIMIT` counts from 1. The first page is `LIMIT 1,50`.
 - A cache miss gives `cache_value: null`, not an error. `getValue()` returns `null`.
 - Many requests at once get a platform 429 that never reaches the function.
-- A SELECT returns at most 300 rows and gives no warning.
+- A SELECT returns at most 300 rows by default and gives no warning.
 - Numbers and IDs come back as strings.
 - `segment.update()` adds a missing key too. The expiry is in whole hours.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).

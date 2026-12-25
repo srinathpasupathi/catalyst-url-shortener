@@ -187,6 +187,10 @@ An unknown alias gives 404. A link that's off, expired or deleted gives 410. A l
 - **Tested locally only:** the API with a signed-in user, one user trying to reach another user's links over HTTP, and the dashboard after sign-in. 36 automated tests run the function and the real `@zcatalyst` packages on Node 24 against the stand-in in `dev/`.
 - **Not tested:** the hosted sign-in page, the browser token across the two domains, a mapped domain, Security Rules, and the Production environment. Check the sign-in first when you deploy.
 
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
+
 ## Related examples
 
 - [catalyst-api-keys](https://github.com/srinathpasupathi/catalyst-api-keys): add API keys and rate limits to an API
