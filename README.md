@@ -60,7 +60,7 @@ The quickest way is to open the repo in Claude Code, Codex or Cursor and paste t
 
 To do it yourself, you need a Catalyst project and the Catalyst CLI (`npm install -g zcatalyst-cli`, then `catalyst login`).
 
-1. Link the folder to your project. Keep the existing `catalyst.json` if it asks.
+1. Link the folder to your project. Check afterwards that the content of `catalyst.json` is unchanged. The project ID is in the [General settings](https://docs.catalyst.zoho.com/en/getting-started/set-up-a-catalyst-project/general-settings/) of your project, and the org ID is part of the [console URL](https://docs.catalyst.zoho.com/en/getting-started/catalyst-organizations/).
 
    ```bash
    catalyst init --org YOUR_ORG_ID -p YOUR_PROJECT_ID -ni
@@ -164,7 +164,7 @@ An unknown alias gives 404. A link that's off, expired or deleted gives 410. A l
 - **HEAD requests got a 405 in the live test**, with an empty reply that didn't come from this code. The function does handle HEAD, and does so locally. Some link checkers send HEAD and may report the link as broken.
 - **`LIMIT` in ZCQL counts from 1.** `LIMIT 0,50` and `LIMIT 1,50` returned the same rows. Paging from 0 shows one row twice.
 - **A conditional `UPDATE` is not a lock.** To let one request win, use an insert into a unique column, as this code does for the alias.
-- **Cached values have limits.** A key can have 50 characters and a value 16,000 ([docs](https://docs.catalyst.zoho.com/en/api/code-reference/cloud-scale/cache/insert-key-value-in-segment/)), and an entry lives for at most two days ([docs](https://docs.catalyst.zoho.com/en/cloud-scale/help/cache/key-concepts/)).
+- **Cached values have limits.** By default, a key can have 50 characters and a value 16,000 ([docs](https://docs.catalyst.zoho.com/en/api/code-reference/cloud-scale/cache/insert-key-value-in-segment/)), and an entry lives for at most two days ([docs](https://docs.catalyst.zoho.com/en/cloud-scale/help/cache/key-concepts/)).
 
 ## What's missing
 
